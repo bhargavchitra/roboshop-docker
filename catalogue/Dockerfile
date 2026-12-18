@@ -14,7 +14,6 @@ COPY --from=builder /app /app
 USER roboshop
 CMD ["node", "server.js"]
 
-
 # FROM node:24.23.0
 # # creates /app directory and move inside /app
 # EXPOSE 8080
